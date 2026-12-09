@@ -163,11 +163,11 @@
     ],
     "need": true,
     "who": "Black or African American high school seniors who are U.S. citizens or permanent residents, with a strong academic record, leadership, community service and financial need.",
-    "opens": "Open now",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-01",
     "confirmed": true,
     "url": "https://ronbrown.org/ron-brown-scholarship/",
-    "notes": "Counselor recommendation and transcript are due December 15. Online only; late applications are not accepted."
+    "notes": "The 2027 application closed December 1, 2026, per the sponsor; counselor recommendations and transcripts were due December 15. Applications open each year after September 1 of senior year."
   },
   {
     "id": "smart",
@@ -186,7 +186,7 @@
     ],
     "min_gpa": 3.0,
     "who": "Students in an approved technical field (computer science, engineering, math, physical sciences and similar), at least 18, with a 3.0 GPA, able to hold a security clearance. Incoming college freshmen have been eligible since 2023.",
-    "opens": "Aug 1, 2026",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-04",
     "confirmed": false,
     "url": "https://www.smartscholarship.org/smart",
@@ -619,11 +619,11 @@
     "min_gpa": 3.5,
     "need": true,
     "who": "High school seniors in the class of 2027 with a 3.50 GPA or higher and parents' adjusted gross income of $125,000 or less, who enroll at a college on the foundation's list right after high school. Any citizenship. Community colleges and online schools do not count.",
-    "opens": "Open now",
-    "deadline": "2026-12-01",
+    "opens": "Jan 15, 2027",
+    "deadline": "2027-03-15",
     "confirmed": true,
     "url": "https://haganscholarships.org/application/",
-    "notes": "The application page gives a deadline of December 1, 2026. You must work 240 paid hours between January 1 and September 1, 2027 to get the fall payment. A transcript and one recommendation letter are required, and you can apply only once."
+    "notes": "The fall application closed December 1, 2026. The foundation's page now lists a Spring 2027 application for the class of 2027: the link goes live after January 15, 2027 and the deadline is March 15, 2027. You must work 240 paid hours between January 1 and September 1, 2027 to get the fall payment. A transcript and one recommendation letter are required, and you can apply only once."
   },
   {
     "id": "afrotc",
@@ -1149,11 +1149,11 @@
     "min_gpa": 3.5,
     "need": true,
     "who": "Graduating high school seniors with an unweighted GPA of 3.5 or higher and household income no greater than $80,000, living in Colorado, Georgia, Illinois, New York, North Carolina, Utah or parts of California.",
-    "opens": "Sep 7, 2026 (round 2)",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-01",
     "confirmed": true,
     "url": "https://greenhouse-community.org/our-scholars/become-a-scholar/",
-    "notes": "In California only Los Angeles, Riverside and Orange counties qualify.",
+    "notes": "In California only Los Angeles, Riverside and Orange counties qualify. The first round closed December 1, 2026; students who passed it complete round two between January 8 and January 25, 2027.",
     "awards": ""
   },
   {
@@ -1198,7 +1198,7 @@
       "eagle"
     ],
     "who": "Eagle Scouts who are NESA members and are enrolled full time in a degree or skilled-trade program, from senior year of high school through junior year of college.",
-    "opens": "Dec 1, 2026",
+    "opens": "Open now",
     "deadline": "2027-02-01",
     "confirmed": true,
     "url": "https://nesa.org/scholarships/",
@@ -2286,11 +2286,11 @@
     ],
     "need": false,
     "who": "Entering freshmen, undergraduates, graduate and law students, and arts students, plus need-based aid. Applicants must hold their own individual or student/youth JACL membership; a parent's family membership does not count.",
-    "opens": "Not posted",
-    "deadline": null,
-    "confirmed": false,
+    "opens": "December 2026",
+    "deadline": "2027-03-01",
+    "confirmed": true,
     "url": "https://jacl.org/scholarships",
-    "notes": "The 2027 dates are not posted yet. The 2026 freshman deadline was March 2 (per a directory), so expect early March. Two national awards per person at most."
+    "notes": "The JACL's 2027 calendar says applications go up in December 2026. Entering freshmen must finish by March 1, 2027 at 11:59 p.m. Hawaii time; all other applications are due April 2, 2027. Two national awards per person at most."
   },
   {
     "id": "lagrant",
@@ -2412,7 +2412,7 @@
     ],
     "need": true,
     "who": "Maine residents graduating from a Maine public high school who will start a two-year or four-year college program the fall after graduation. Judged on academics, community impact and financial need.",
-    "opens": "Dec 1, 2026",
+    "opens": "Open now",
     "deadline": "2027-03-01",
     "confirmed": true,
     "url": "https://www.mitchellinstitute.org/scholarship/",
@@ -2557,7 +2557,7 @@
       "arts"
     ],
     "who": "Jazz composers at least 13 and under 30 on December 1, 2026 who are U.S. citizens, permanent residents or on a U.S. student visa. Submit the score of one original jazz work (no arrangements); past winners of other ASCAP Foundation awards must send a work from the last three years. Entrants under 18 apply through a parent or guardian.",
-    "opens": "Nov 2, 2026",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-01",
     "confirmed": true,
     "url": "https://www.ascapfoundation.org/programs/awards/herb-alpert-composer",
@@ -2724,11 +2724,11 @@
       "NJ"
     ],
     "who": "New Jersey high school seniors who plan to major in accounting (or take an accounting concentration of at least 24 credits) at a U.S. college. Needs a 3.2 GPA over three years, or an SAT of 1260 or ACT of 26. U.S. citizen or permanent resident.",
-    "opens": "Open now",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-07",
     "confirmed": true,
     "url": "https://www.njcpa.org/build-career/become-a-cpa/scholarships/high-school",
-    "notes": "Closes at 11:59 p.m. on December 7, 2026. Selection uses grades, test scores, an essay and an interview. Students starting at a two-year college must sign a letter of intent to finish a four-year accounting degree."
+    "notes": "The application closed December 7, 2026; finalists interview online on January 16, 2027. The NJCPA says the next application will be available in fall 2027. Selection uses grades, test scores, an essay and an interview. Students starting at a two-year college must sign a letter of intent to finish a four-year accounting degree."
   },
   {
     "id": "seg",
@@ -3013,11 +3013,11 @@
       "service"
     ],
     "who": "Legally blind students in the 50 states, D.C. or Puerto Rico who will be in a full-time degree program at an accredited college in the fall. Judged on academics, community service and leadership; an interview with your state NFB affiliate president is required.",
-    "opens": "December 2026",
+    "opens": "Open now",
     "deadline": "2027-03-31",
-    "confirmed": false,
+    "confirmed": true,
     "url": "https://nfb.org/programs-services/scholarships-and-awards/scholarship-program",
-    "notes": "The NFB says the 2027 application opens in December. The March 31 deadline is last cycle's moved forward a year. Finalists must attend the NFB national convention in July, where winners are announced."
+    "notes": "The NFB's page says the 2027 application is open and the deadline is March 31. Finalists must attend the NFB national convention in July, where winners are announced."
   },
   {
     "id": "ans-freshman",
@@ -3171,7 +3171,7 @@
     ],
     "need": false,
     "who": "High school juniors and seniors who are current officers of a student council affiliated with NASC, have an NASC student account verified by their adviser, and plan to attend an accredited U.S. college, military institute or trade school.",
-    "opens": "Sep 15, 2026",
+    "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-02",
     "confirmed": true,
     "url": "https://nasc.principals.org/scholarship/",
@@ -3492,5 +3492,288 @@
     "states": [
       "VA"
     ]
+  },
+  {
+    "id": "courageous-persuaders",
+    "name": "Courageous Persuaders Scholarship Competition",
+    "sponsor": "Detroit Auto Dealers Association Education Foundation",
+    "amount": "Cash scholarships; more than $21,000 awarded in 2024",
+    "value": 2000,
+    "awards": "",
+    "grades": [
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior"
+    ],
+    "tags": [
+      "arts"
+    ],
+    "need": false,
+    "who": "High school students in grades 9 to 12, age 19 or under, at a high school in the 48 contiguous states or D.C. Make a 30-second TV commercial that promotes safe driving to middle school students; teams may enter.",
+    "opens": "Open now",
+    "deadline": "2027-04-05",
+    "confirmed": true,
+    "url": "https://courageouspersuaders.com/official-rules/",
+    "notes": "Upload the video to a public site such as YouTube and send the link with the online entry form by April 5, 2027. Middle school classrooms help judge. AI-generated or copyrighted images disqualify an entry, and team winners split the prize."
+  },
+  {
+    "id": "schubert-club",
+    "name": "Bruce P. Carlson Student Scholarship Competition",
+    "sponsor": "Schubert Club",
+    "amount": "High school division: $2,000 first, $1,500 second, $500 third in each category",
+    "value": 2000,
+    "awards": "Three prizes in each of 15 categories",
+    "grades": [
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "music",
+      "arts"
+    ],
+    "states": [
+      "MN",
+      "WI",
+      "SD",
+      "ND",
+      "IA"
+    ],
+    "need": false,
+    "who": "Classical musicians who live or study in Minnesota, Wisconsin, South Dakota, North Dakota or Iowa, competing in piano, strings, brass and winds, guitar or voice. Junior and senior high students have their own division.",
+    "opens": "Open now",
+    "deadline": "2027-01-18",
+    "confirmed": true,
+    "url": "https://schubert.org/education/competition/",
+    "notes": "Preliminary videos are due January 18, 2027; finals are in person March 20 and 21, 2027 at Macalester College in St. Paul. Prize money is for further music study. There is no longer an application fee."
+  },
+  {
+    "id": "archibald-rutledge",
+    "name": "Archibald Rutledge Scholarship Program",
+    "sponsor": "South Carolina Department of Education",
+    "amount": "About $2,000",
+    "value": 2000,
+    "awards": "5",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "arts",
+      "music"
+    ],
+    "states": [
+      "SC"
+    ],
+    "need": false,
+    "who": "Twelfth graders at South Carolina public schools who are U.S. citizens, have attended a South Carolina public school for the past two years and will go to a South Carolina college. Submit original work in creative writing, dance, music composition, theatre (a one-act script) or visual arts.",
+    "opens": "December 2026",
+    "deadline": "2027-02-08",
+    "confirmed": true,
+    "url": "https://ed.sc.gov/instruction/standards/grants-and-awards/archibald-rutledge-scholarship-program/",
+    "notes": "Entries must reach the Department of Education by 5:00 p.m. or be postmarked by February 8, 2027; the application forms go online in December 2026. Work must have been made in the 2025-26 or 2026-27 school year. Students going to college out of state cannot apply."
+  },
+  {
+    "id": "stark-cf",
+    "name": "Stark Community Foundation Scholarships",
+    "sponsor": "Stark Community Foundation",
+    "amount": "Varies by fund",
+    "value": 1500,
+    "awards": "Many funds from one application",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "OH"
+    ],
+    "need": false,
+    "who": "Students with ties to Stark County, Ohio and its neighbours. One General Scholarship Application matches you to the foundation's funds; each fund sets its own rules, and many are for graduates of particular high schools or for certain majors.",
+    "opens": "Dec 15, 2026",
+    "deadline": "2027-04-01",
+    "confirmed": true,
+    "url": "https://www.starkcf.org/for-grantees/for-students/scholarship-opportunities",
+    "notes": "The foundation's page says the 2027-28 cycle runs from December 15, 2026 to April 1, 2027 at 11:59 p.m. Some funds ask extra questions or an essay after you submit the general application."
+  },
+  {
+    "id": "idaho-cf",
+    "name": "Idaho Community Foundation Scholarships",
+    "sponsor": "Idaho Community Foundation",
+    "amount": "Varies by fund",
+    "value": 1500,
+    "awards": "More than 65 scholarship programs",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "ID"
+    ],
+    "need": false,
+    "who": "Idaho students. Funds are grouped by region plus statewide funds; some are for graduating seniors going to an Idaho college, others for certain majors, schools or towns.",
+    "opens": "Jan 1, 2027",
+    "deadline": "2027-03-15",
+    "confirmed": true,
+    "url": "https://www.idahocf.org/students",
+    "notes": "The foundation says applications are open January 1 to March 15, 2027. Pick your region and also check the statewide list. A few funds have their own dates or apply through another organization, such as Idaho Power."
+  },
+  {
+    "id": "alaska-cf",
+    "name": "Alaska Community Foundation Scholarships",
+    "sponsor": "Alaska Community Foundation",
+    "amount": "Varies by fund",
+    "value": 1500,
+    "awards": "More than 60 scholarships from one application",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "AK"
+    ],
+    "need": false,
+    "who": "Alaska students heading to college, trade school or other training. One application matches you to every fund you qualify for, including the flagship Alaska Scholarship and funds for particular schools, towns, sports and careers.",
+    "opens": "January 15",
+    "deadline": "2027-03-15",
+    "confirmed": false,
+    "url": "https://alaskacf.org/scholarships/",
+    "notes": "The foundation's page says the application opens January 15 and closes March 15 but does not name the year, so the 2027 date is not confirmed."
+  },
+  {
+    "id": "cfsem",
+    "name": "Community Foundation for Southeast Michigan Scholarships",
+    "sponsor": "Community Foundation for Southeast Michigan",
+    "amount": "Varies by fund",
+    "value": 1500,
+    "awards": "Many funds from one application",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "MI"
+    ],
+    "need": false,
+    "who": "Students from southeast Michigan. One online application considers you for every scholarship fund the foundation manages; each fund has its own rules.",
+    "opens": "Open now",
+    "deadline": "2027-02-26",
+    "confirmed": true,
+    "url": "https://cfsem.org/scholarships/scholarship-application/",
+    "notes": "Registration opened December 1 and the 2027 deadline is February 26, 2027 at 11:59 p.m. Eastern. You need a transcript, activity questions and essays; up to two recommendation letters are optional. High school email addresses are not accepted."
+  },
+  {
+    "id": "hoffa",
+    "name": "James R. Hoffa Memorial Scholarship Fund",
+    "sponsor": "James R. Hoffa Memorial Scholarship Fund",
+    "amount": "$1,000 to $10,000 (academic); $500 to $2,000 (vocational)",
+    "value": 10000,
+    "awards": "",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "merit"
+    ],
+    "need": false,
+    "who": "High school seniors who are the children or financial dependents of members of the Teamsters Union in the U.S., including BMWED and BLET members. Academic and vocational awards.",
+    "opens": "Open now",
+    "deadline": null,
+    "confirmed": false,
+    "url": "https://www.jrhmsf.org/",
+    "notes": "The fund's site says to apply now through ISTS but does not post a deadline; directories list dates from March 1 to May 1, 2027, so check before relying on one. The award ranges come from Teamsters Local 213, not the fund's own page."
+  },
+  {
+    "id": "page-grant",
+    "name": "Page Grant",
+    "sponsor": "Page Education Foundation",
+    "amount": "$2,500 to $3,500 a year, renewable",
+    "value": 14000,
+    "awards": "",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "service",
+      "need"
+    ],
+    "states": [
+      "MN"
+    ],
+    "need": false,
+    "who": "Students of color who graduate from a Minnesota high school and attend a Minnesota college, university, community or technical college full time. Recipients do 50 hours of tutoring or mentoring with K-8 children during the year.",
+    "opens": "Jan 1, 2027",
+    "deadline": "2027-04-01",
+    "confirmed": false,
+    "url": "https://www.page-ed.org/apply/new-applicants/",
+    "notes": "The foundation's page still shows the 2026-27 cycle (January 1 to April 1, 2026), so the 2027 dates are last cycle's moved forward a year. Graduating seniors get priority among new applicants; selection uses the essays, the service project plan and a recommendation letter."
+  },
+  {
+    "id": "wwgf",
+    "name": "Women's Western Golf Foundation Scholarship",
+    "sponsor": "Women's Western Golf Foundation",
+    "amount": "$20,000 ($5,000 a year for four years)",
+    "value": 20000,
+    "awards": "Up to 20",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "need",
+      "leadership"
+    ],
+    "groups": [
+      "women"
+    ],
+    "need": true,
+    "who": "Women in their senior year of high school who take part in golf (skill is not judged), show character, integrity and leadership, and need financial help to attend a four-year college in the U.S.",
+    "opens": "Open now",
+    "deadline": "2027-03-01",
+    "confirmed": true,
+    "url": "https://www.wwga.org/scholarships",
+    "notes": "The 2027 application opened November 1, 2026 and everything is due March 1, 2027. Needs a two-page essay, a short statement on your family's finances, a school evaluation form with transcript and a recommendation letter. Decisions come in April or May 2027."
+  },
+  {
+    "id": "aer-ursano",
+    "name": "Maj. Gen. James Ursano Scholarship Program",
+    "sponsor": "Army Emergency Relief",
+    "amount": "Varies with the number of applicants and the yearly budget",
+    "value": 2000,
+    "awards": "",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "military"
+    ],
+    "groups": [
+      "military"
+    ],
+    "need": false,
+    "who": "Children under 24 of Army soldiers who are on active duty, retired, medically retired, gray-area retirees, deceased, or Active Guard Reserve and Army Reserve on Title 10 orders, listed as dependents in DEERS, working toward a first undergraduate degree or technical certificate. Trade schools count.",
+    "opens": "Jan 1, 2027",
+    "deadline": "2027-04-01",
+    "confirmed": false,
+    "url": "https://www.armyemergencyrelief.org/scholarships/",
+    "notes": "The page still shows the 2026-27 cycle (January 1 to April 1, 2026), so the 2027 dates are last cycle's moved forward a year. You must reapply every year, and the FAFSA Submission Summary is part of the application."
   }
 ]
