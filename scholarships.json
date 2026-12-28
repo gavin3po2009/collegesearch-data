@@ -188,7 +188,7 @@
     "who": "Students in an approved technical field (computer science, engineering, math, physical sciences and similar), at least 18, with a 3.0 GPA, able to hold a security clearance. Incoming college freshmen have been eligible since 2023.",
     "opens": "Closed; reopens next cycle",
     "deadline": "2026-12-04",
-    "confirmed": false,
+    "confirmed": true,
     "url": "https://www.smartscholarship.org/smart",
     "notes": "You owe one year of civilian work at a Defense Department lab for each year funded, and it includes summer internships. Deadline is the first Friday of December; directories disagree by a day or two, so check the portal."
   },
@@ -255,11 +255,11 @@
     ],
     "min_gpa": 2.5,
     "who": "High school seniors in the 50 states, D.C. or Puerto Rico with a 2.5 GPA or higher who show drive and a record of giving back to their community.",
-    "opens": "Sep 1, 2026",
-    "deadline": "2026-12-22",
+    "opens": "Open now",
+    "deadline": "2026-12-30",
     "confirmed": true,
     "url": "https://scholarshipamerica.org/scholarship/equitableexcellence/",
-    "notes": "Deadline read from the sponsor page: December 22, 2026, 3:00 p.m. Central. Requires a transcript and the first two pages of a recent IRS Form 1040. Run by Scholarship America."
+    "notes": "The sponsor extended the deadline to December 30, 2026, 3:00 p.m. Central. Requires a transcript and the first two pages of a recent IRS Form 1040. Run by Scholarship America."
   },
   {
     "id": "ge-reagan",
@@ -303,7 +303,7 @@
       "service"
     ],
     "who": "Ages 16 to 26, legal U.S. residents, heading to or enrolled in a two-year, four-year, vocational or trade program. No GPA or test score requirements; it's about your passion and the impact you want to make.",
-    "opens": "Fall 2026",
+    "opens": "Open now",
     "deadline": "2027-01-05",
     "confirmed": true,
     "url": "https://tacobellfoundation.org/live-mas-scholarship/",
@@ -355,7 +355,7 @@
     "deadline": "2027-01-14",
     "confirmed": true,
     "url": "https://jackierobinson.org/apply/",
-    "notes": "Closes at 5:00 p.m. Eastern. Past cycles also required the CSS Profile and a recommendation letter by the same date."
+    "notes": "The application and letter of recommendation are due January 14, 2027 at 5:00 p.m. Eastern. Because of a College Board outage, the CSS Profile alone is now due January 29, 2027."
   },
   {
     "id": "apia",
@@ -495,11 +495,11 @@
       "leadership"
     ],
     "who": "Young people aged 8 to 18 living in the U.S. or Canada who have led a significant service project helping people or the environment.",
-    "opens": "Early 2027",
-    "deadline": "2027-04-15",
+    "opens": "Jan 7, 2027",
+    "deadline": "2027-03-15",
     "confirmed": false,
     "url": "https://barronprize.org/apply/",
-    "notes": "Two steps last cycle: a pre-application by March 15 and the full application by April 15. Dates shown are 2026's moved forward a year."
+    "notes": "Two steps: a pre-application due March 15 at 5 p.m. Mountain, then the full application due April 15. The date shown is the first step, which you cannot skip. The site gives these as yearly dates (the pre-application opens each January 7) without naming 2027, so they are not marked confirmed."
   },
   {
     "id": "aicf",
@@ -569,7 +569,7 @@
     "min_gpa": 2.3,
     "need": true,
     "who": "High school seniors with financial need and a 2.3 GPA or higher who plan a bachelor's degree on one of two tracks: software development (computer science, computer engineering, data science, information systems) or automation engineering (electrical, mechanical, industrial engineering). Must have taken a computer science, engineering or robotics course, or take Amazon's assessment instead. Must be authorized to work in the U.S.",
-    "opens": "Nov 3, 2026",
+    "opens": "Open now",
     "deadline": "2027-01-05",
     "confirmed": true,
     "url": "https://www.amazonfutureengineer.com/scholarships",
@@ -1363,11 +1363,12 @@
       "hispanic"
     ],
     "who": "High school seniors of Hispanic heritage who are U.S. citizens, permanent residents or DACA recipients. Need-based, with merit considered.",
-    "opens": "Fall",
-    "deadline": null,
-    "confirmed": false,
+    "opens": "Open now",
+    "deadline": "2027-02-15",
+    "confirmed": true,
     "url": "https://www.mcdonalds.com/us/en-us/community/hacer.html",
-    "notes": "The official page blocked automated checking and directories disagree on the details: deadlines range from February 5 to February 24, and the minimum GPA from 2.5 to 3.0. Confirm on the site."
+    "notes": "McDonald's page says the application is open until February 15, 2027. You must be under 21 and have at least a 2.8 GPA. A transcript, a personal statement and a list of community service projects are required; semifinalists also send their FAFSA Submission Summary and are interviewed.",
+    "min_gpa": 2.8
   },
   {
     "id": "morehead-cain",
@@ -1711,11 +1712,11 @@
       "leadership"
     ],
     "who": "U.S. high school students who led an activity in the last 12 months that advanced racial equity or understanding in their school or community. Grades are not considered. A sponsor who is not a relative completes part of the application.",
-    "opens": "Fall",
-    "deadline": "2027-01-15",
-    "confirmed": false,
+    "opens": "Open now",
+    "deadline": "2027-01-12",
+    "confirmed": true,
     "url": "https://pprize.princeton.edu/apply",
-    "notes": "The prize site blocks automated reading. Directories list January 15, 2027; the 2025 application form said January 31. Winners also get a paid trip to the Symposium on Race at Princeton.",
+    "notes": "The prize's own site says applications are due January 12, 2027 (some directories wrongly list January 15). An adult sponsor who is not a relative must complete part of the application. Winners also get a paid trip to the Symposium on Race at Princeton.",
     "need": false
   },
   {
@@ -2862,7 +2863,7 @@
     ],
     "need": true,
     "who": "High school seniors in the U.S. who will start a computer science or similar degree full-time at a four-year nonprofit college and hope to work in software engineering. Chosen on passion and skill in technology and on financial need measured by the FAFSA.",
-    "opens": "Dec 21, 2026",
+    "opens": "Open now",
     "deadline": "2027-03-05",
     "confirmed": true,
     "url": "https://careers.linkedin.com/pathways-programs/possibilities-scholarship",
@@ -3772,9 +3773,9 @@
     "who": "Children under 24 of Army soldiers who are on active duty, retired, medically retired, gray-area retirees, deceased, or Active Guard Reserve and Army Reserve on Title 10 orders, listed as dependents in DEERS, working toward a first undergraduate degree or technical certificate. Trade schools count.",
     "opens": "Jan 1, 2027",
     "deadline": "2027-04-01",
-    "confirmed": false,
+    "confirmed": true,
     "url": "https://www.armyemergencyrelief.org/scholarships/",
-    "notes": "The page still shows the 2026-27 cycle (January 1 to April 1, 2026), so the 2027 dates are last cycle's moved forward a year. You must reapply every year, and the FAFSA Submission Summary is part of the application."
+    "notes": "The page now says the 2027-28 cycle for children runs from January 1 through April 1, 2027. You must reapply every year, and the FAFSA Submission Summary is part of the application."
   },
   {
     "id": "goldwater",
@@ -4010,11 +4011,11 @@
     ],
     "need": false,
     "who": "Students from the Greater Hartford, Connecticut area. Each fund has its own criteria, such as town, GPA, field of study or financial need.",
-    "opens": "Dec 15, 2026",
+    "opens": "Open now",
     "deadline": null,
     "confirmed": false,
     "url": "https://www.hfpg.org/scholarships/",
-    "notes": "One universal application covers the foundation's scholarship funds; the foundation says the 2027-28 application opens December 15, 2026. It had not posted a closing date when checked. A College Board listing gives February 1, 2027; confirm on the foundation's site."
+    "notes": "One universal application covers the foundation's scholarship funds, and the foundation says 2027-28 applications are now open. It had not posted a closing date when checked. A College Board listing gives February 1, 2027; confirm on the foundation's site and apply early."
   },
   {
     "id": "occf",
@@ -4269,5 +4270,373 @@
     "confirmed": false,
     "url": "https://cfhoco.org/grants-and-scholarships/scholarships/",
     "notes": "The foundation says the 2027 application for Howard County graduating seniors opens in February 2027; the opening and deadline dates are listed as to be determined, so check back then."
+  },
+  {
+    "id": "jw-pepper",
+    "name": "J.W. Pepper Music Education Scholarship",
+    "sponsor": "J.W. Pepper & Son",
+    "amount": "$10,000",
+    "value": 10000,
+    "awards": "Up to 3",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "music",
+      "merit"
+    ],
+    "need": false,
+    "who": "High school seniors or graduates entering their first full year at a four-year college, full time, in a music education degree program. You must be a current or former member in good standing of your high school's band, orchestra or choir.",
+    "opens": "Open now",
+    "deadline": "2027-02-15",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/jwpepper/",
+    "notes": "Closes at 3:00 p.m. Central on February 15, 2027; applicants hear back in April. Financial need is not considered. One-time award, run by Scholarship America."
+  },
+  {
+    "id": "penguin-writing",
+    "name": "Penguin Random House Creative Writing Awards",
+    "sponsor": "Penguin Random House and We Need Diverse Books",
+    "amount": "$10,000",
+    "value": 10000,
+    "awards": "Six $10,000 awards, one in each genre",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "arts",
+      "essay"
+    ],
+    "need": false,
+    "who": "Seniors at U.S. public high schools graduating in spring 2027, age 21 or under, who will start a two-year, four-year or vocational program in fall 2027. Submit one original, unpublished piece of poetry, spoken word, fiction, memoir, graphic novel or an answer to the book bans prompt.",
+    "opens": "Open now",
+    "deadline": "2027-01-15",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/penguinrandomhouse/",
+    "notes": "Closes January 15, 2027 at 3:00 p.m. Central or as soon as 1,000 applications arrive, so apply early. The piece cannot come from a class assignment, a college essay or another contest. A seventh $10,000 prize goes to the top entrant from the New York City area. Run by Scholarship America."
+  },
+  {
+    "id": "snc-stem",
+    "name": "SNC STEM Scholarship",
+    "sponsor": "Sierra Nevada Corporation (Ozmen Foundation)",
+    "amount": "$7,500",
+    "value": 7500,
+    "awards": "5",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "stem",
+      "need",
+      "merit"
+    ],
+    "min_gpa": 3.5,
+    "need": true,
+    "who": "U.S. citizens who are high school seniors, undergraduates or graduate students pursuing a non-medical STEM degree and career, with financial need.",
+    "opens": "Open now",
+    "deadline": "2027-01-13",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/snc/",
+    "notes": "Closes at 3:00 p.m. Central on January 13, 2027; applicants hear back in late March. One online recommendation is due within three business days after the deadline. Winners are matched with an SNC mentor, and you can reapply each year. Run by Scholarship America."
+  },
+  {
+    "id": "essential-visionaries",
+    "name": "Essential Visionaries Scholarship Fund",
+    "sponsor": "Scholarship America",
+    "amount": "Up to $10,000 a year at four-year schools, up to $5,000 at two-year schools",
+    "value": 40000,
+    "awards": "",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "need",
+      "service"
+    ],
+    "min_gpa": 2.5,
+    "need": true,
+    "who": "High school seniors, graduates and undergraduates in the U.S. with financial need who are majoring in education, counseling, social work, psychology or nursing. Everyone except nursing students must show a commitment to working in K-12 schools.",
+    "opens": "Open now",
+    "deadline": "2027-01-11",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/essentialvisionaries/",
+    "notes": "Closes at 3:00 p.m. Central on January 11, 2027; applicants hear back in February. Can be renewed for up to four more years or until a bachelor's degree is earned. Part-time students get half the amount."
+  },
+  {
+    "id": "fossi",
+    "name": "Future of STEM Scholars Initiative (FOSSI)",
+    "sponsor": "American Chemistry Council, AIChE, Chemours and HBCU Week Foundation",
+    "amount": "$40,000 ($10,000 a year for four years)",
+    "value": 40000,
+    "awards": "81 in 2026",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "stem",
+      "merit"
+    ],
+    "min_gpa": 3.0,
+    "need": false,
+    "who": "U.S. citizens and permanent residents entering their freshman year in a preferred STEM major at a Historically Black College or University (HBCU). Chemistry and chemical, mechanical and electrical engineering get priority; computer science, math and physics also count.",
+    "opens": "Open now",
+    "deadline": "2027-01-08",
+    "confirmed": true,
+    "url": "https://futureofstemscholars.org/FOSSI/apply",
+    "notes": "The site's timeline gives January 8, 2027 as the due date (a banner on the same page still shows last year's date); notifications begin April 15. The 3.0 GPA is unweighted. You must stay in an approved major at an HBCU and keep a 2.5 GPA. Includes mentoring and internship connections."
+  },
+  {
+    "id": "engineerteen",
+    "name": "EngineerTeen Writing Contest",
+    "sponsor": "National Academy of Engineering",
+    "amount": "$500 to $1,000",
+    "value": 1000,
+    "awards": "Three prizes in each grade group",
+    "grades": [
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior"
+    ],
+    "tags": [
+      "stem",
+      "essay"
+    ],
+    "need": false,
+    "who": "Individual students in grades 3 to 12, judged in grade groups (7 to 9 and 10 to 12 for high schoolers). The 2027 topic is How to Train Your Robot: write a narrative of up to 1,200 words about teaching an AI robot to be safe and fair, plus a storyboard of 4 to 10 panels.",
+    "opens": "Open now",
+    "deadline": "2027-02-01",
+    "confirmed": true,
+    "url": "https://www.engineerteen.org/4586",
+    "notes": "Formerly the EngineerGirl contest. Due by 11:59 p.m. Eastern on February 1, 2027. Prizes are $1,000, $750 and $500, paid in cash. High school entries need a reference list of up to 8 sources. AI may help with research but may not write the entry."
+  },
+  {
+    "id": "exploravision",
+    "name": "Toshiba/NSTA ExploraVision",
+    "sponsor": "Toshiba and the National Science Teaching Association",
+    "amount": "First place: $10,000 savings bond at maturity or $5,000 for each team member",
+    "value": 5000,
+    "awards": "24 regional winning teams; first and second place national teams",
+    "grades": [
+      "freshman",
+      "sophomore",
+      "junior",
+      "senior"
+    ],
+    "tags": [
+      "stem"
+    ],
+    "need": false,
+    "who": "Teams of two to four students in kindergarten to grade 12 in the U.S. or Canada who imagine a technology that could exist in 10 or more years. High schoolers compete in the grades 7 to 9 or 10 to 12 group.",
+    "opens": "Open now",
+    "deadline": "2027-01-27",
+    "confirmed": true,
+    "url": "https://www.exploravision.org/",
+    "notes": "NSTA says registration is open until January 27, 2027. First-place team members choose a $10,000 Series EE bond (its value at maturity), $5,000 in cash or $5,000 in a 529 plan; second place gets half that. You enter as a team, not alone."
+  },
+  {
+    "id": "nm-cancer-survivor",
+    "name": "Northwestern Mutual Childhood Cancer Survivor Scholarship",
+    "sponsor": "Northwestern Mutual Foundation",
+    "amount": "$5,000, renewable for one more year",
+    "value": 10000,
+    "awards": "Up to 25",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "need"
+    ],
+    "need": true,
+    "who": "U.S. citizens and permanent residents age 25 and under who have survived cancer or are in treatment now, and will study full time at a two-year, four-year or vocational school. Financial need must be shown.",
+    "opens": "Open now",
+    "deadline": "2027-02-01",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/nmsurvivors/",
+    "notes": "Closes at 3:00 p.m. Central on February 1, 2027; applicants hear back in April. Your physician must sign a medical verification form that is uploaded with the application. A separate scholarship with the same deadline is open to brothers and sisters of childhood cancer patients. Run by Scholarship America."
+  },
+  {
+    "id": "goya-culinary",
+    "name": "Goya Foods Culinary Arts Scholarship",
+    "sponsor": "Goya Foods",
+    "amount": "$20,000 ($5,000 a year for four years)",
+    "value": 20000,
+    "awards": "Up to 4",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "need",
+      "merit"
+    ],
+    "min_gpa": 3.0,
+    "need": true,
+    "who": "Entering college freshmen majoring full time in culinary arts or food sciences. U.S. citizens, permanent residents and DACA recipients qualify. Financial need must be shown.",
+    "opens": "Open now",
+    "deadline": "2027-03-01",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/goyaculinary/",
+    "notes": "Closes at 3:00 p.m. Central on March 1, 2027; applicants hear back in mid-April. Community college students must plan to transfer to a four-year school to receive the full amount. Proof of citizenship or residency and one online recommendation are required. Run by Scholarship America."
+  },
+  {
+    "id": "alliant-innovation",
+    "name": "Alliant Energy Innovation Scholarship",
+    "sponsor": "Alliant Energy",
+    "amount": "$1,000",
+    "value": 1000,
+    "awards": "Up to 25",
+    "grades": [
+      "senior"
+    ],
+    "tags": [
+      "stem",
+      "merit"
+    ],
+    "states": [
+      "IA",
+      "WI"
+    ],
+    "min_gpa": 2.5,
+    "need": false,
+    "who": "High school seniors age 24 and under whose home gets its utility service from Alliant Energy in Iowa or Wisconsin, planning a STEM degree or a skilled trade program at a school inside Alliant's service area.",
+    "opens": "Open now",
+    "deadline": "2027-02-03",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/alliantenergyinnovation/",
+    "notes": "Closes at 3:00 p.m. Central on February 3, 2027; applicants hear back in mid-March. One-time award. Families of Alliant Energy employees cannot apply. Run by Scholarship America."
+  },
+  {
+    "id": "seattle-foundation",
+    "name": "Seattle Foundation Scholarships",
+    "sponsor": "Seattle Foundation",
+    "amount": "Up to $5,000",
+    "value": 5000,
+    "awards": "More than 25",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "need",
+      "stem"
+    ],
+    "states": [
+      "WA",
+      "OR"
+    ],
+    "need": true,
+    "who": "Mostly Washington residents with financial need; one fund for engineering students also takes Oregon residents. One application covers eight programs, including the Lambeth Family Scholarship for Washington students in STEM, economics or business (3.0 GPA) and funds for certain Seattle and Lake Washington high schools.",
+    "opens": "Open now",
+    "deadline": "2027-02-09",
+    "confirmed": true,
+    "url": "https://scholarshipamerica.org/scholarship/seattlefoundation/",
+    "notes": "Closes at 3:00 p.m. Central (1:00 p.m. Pacific) on February 9, 2027. Each program has its own rules, and some are only for graduate or older returning students. Run by Scholarship America."
+  },
+  {
+    "id": "cf-atlanta",
+    "name": "Community Foundation for Greater Atlanta Scholarships",
+    "sponsor": "Community Foundation for Greater Atlanta",
+    "amount": "Varies by fund; up to $6,000 a year for four years",
+    "value": 6000,
+    "awards": "Hundreds of awards from many funds",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "GA"
+    ],
+    "need": false,
+    "who": "Students planning full-time study in 2027-28, mostly from the Atlanta area. The General Scholarship application covers 12 funds at once. The Nancy Penn Lyons fund is for Georgia seniors with a 3.0 GPA, community service and a 1000 SAT or 22 ACT; the Mayor's Youth Scholarship is for City of Atlanta students.",
+    "opens": "Dec 14, 2026",
+    "deadline": "2027-03-01",
+    "confirmed": true,
+    "url": "https://cfgreateratlanta.org/scholarships/",
+    "notes": "Most applications opened December 14, 2026 and close March 1, 2027; decisions are sent by July 9, 2027. The Jim Kennedy Scholarship, only for children of Cox employees, closes January 19, 2027."
+  },
+  {
+    "id": "nccf",
+    "name": "North Carolina Community Foundation Scholarships",
+    "sponsor": "North Carolina Community Foundation",
+    "amount": "Varies by fund; nearly $2 million awarded in 2026",
+    "value": 1500,
+    "awards": "454 students in 2026",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "NC"
+    ],
+    "need": false,
+    "who": "North Carolina students. Each fund has rules set by its donor, many tied to a county, school or field of study.",
+    "opens": "Dec 15, 2026",
+    "deadline": "2027-03-02",
+    "confirmed": true,
+    "url": "https://www.nccommunityfoundation.org/scholarships",
+    "notes": "Most scholarships opened December 15, 2026 and close March 2, 2027 at 5 p.m. Eastern. The 2026 awards included a disaster relief scholarship for students in western North Carolina."
+  },
+  {
+    "id": "east-tn-foundation",
+    "name": "East Tennessee Foundation Scholarships",
+    "sponsor": "East Tennessee Foundation",
+    "amount": "Varies by fund",
+    "value": 1500,
+    "awards": "Many funds from one application",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "TN"
+    ],
+    "need": false,
+    "who": "Mainly students from East Tennessee. The ETF Common Scholarship Application matches you to the funds you qualify for; a few funds have their own application, such as an essay contest for Oak Ridge High School seniors.",
+    "opens": "Nov 2, 2026",
+    "deadline": "2027-02-11",
+    "confirmed": true,
+    "url": "https://easttennesseefoundation.org/students/apply-for-scholarships/",
+    "notes": "Applications for the 2027-28 year opened November 2, 2026 and close February 11, 2027. The application is not complete until any letters of recommendation arrive, so ask for them early."
+  },
+  {
+    "id": "cf-memphis",
+    "name": "Community Foundation of Greater Memphis Scholarships",
+    "sponsor": "Community Foundation of Greater Memphis",
+    "amount": "Varies by fund; $160,045 awarded in 2026",
+    "value": 2700,
+    "awards": "59 awards in 2026",
+    "grades": [
+      "senior",
+      "college"
+    ],
+    "tags": [
+      "merit",
+      "need"
+    ],
+    "states": [
+      "TN"
+    ],
+    "need": true,
+    "who": "Students from the Memphis area, mostly Shelby County, Tennessee, going to an accredited college, university, or vocational or technical school. Separate funds cover different schools, careers and trades.",
+    "opens": "Jan 15, 2027",
+    "deadline": "2027-04-01",
+    "confirmed": true,
+    "url": "https://cfgm.org/grants-scholarships/scholarships/",
+    "notes": "The 2027 application opens January 15, 2027. Graduating high school seniors must apply by April 1; adult learners have until June 1."
   }
 ]
